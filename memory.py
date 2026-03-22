@@ -60,7 +60,8 @@ DEFAULT_RUNTIME = {
     "cooldown_until": "",
     "recent_topics": [],
     "last_memory_update_at": "",
-    "last_avatar_check_at": ""
+    "last_avatar_check_at": "",
+    "welcome_sent": False          # set True after the first-boot welcome is sent
 }
 
 # ── File I/O ──────────────────────────────────────────────────────────────────

@@ -17,6 +17,7 @@ from prompts import (
     MEMORY_EXTRACTION_PROMPT,
     SEARCH_DECISION_PROMPT,
     PROACTIVE_PROMPT,
+    WELCOME_PROMPT, WELCOME_FALLBACK,
 )
 
 load_dotenv()
